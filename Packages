@@ -1,18 +1,19 @@
 Package: com.craw.ios7appzoom
-Version: 2.0.0
+Version: 3.0.0
 Architecture: iphoneos-arm
 Maintainer: craw
 Depends: firmware (>= 6.0), mobilesubstrate, preferenceloader
-Filename: debs/com.craw.ios7appzoom_2.0.0_iphoneos-arm.deb
-Size: 19876
-MD5sum: 8a6f498eef10dbc777088c928acb8045
-SHA1: 9ff902825a68bb6e3920543062754105a0bebff4
-SHA256: c8b89af561162acd564498d590e5c417eed090ec35d1965e1920afcac391712e
+Filename: debs/com.craw.ios7appzoom_3.0.0_iphoneos-arm.deb
+Size: 22174
+MD5sum: 5dcceb3a352ae1763181615fa82e6483
+SHA1: 8a4f012e3a9b580e4173b42fd6f164c82eab34a5
+SHA256: b046d1d5d20318dae925737b7abf9c93aaa7715cc1f18a07bf8b356e1ff72d73
 Section: Tweaks
 Description: iOS 7 / iOS 12+ style app launch animation for iOS 6
- Removes the iOS 6 icon scatter/split, zooms the whole home screen
- into the app and back, and grows the app out of its icon. iPhone and
- iPad, all orientations. Includes Settings switches.
+ Replaces the iOS 6 icon scatter/split with a single smooth zoom:
+ the app grows from the icon to full screen and back, and the home
+ screen zooms toward it. iPhone and iPad, all orientations. Includes
+ Settings switches.
 Author: craw
 Name: iOS7AppZoom
 
