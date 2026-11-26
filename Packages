@@ -1,0 +1,16 @@
+Package: com.craw.ios7zoom
+Version: 0.0.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: craw
+Installed-Size: 76
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.craw.ios7zoom_0.0.1-1+debug_iphoneos-arm.deb
+Size: 3972
+MD5sum: 2971e412de95ce217f6a1ecbe8ae3f15
+SHA1: 8ad6c3917b4dce32ae9c487f87f8d8337889ce79
+SHA256: 858b42f1f4157f97d451582084d0446da835fa878ddea2a3a2bfb87db0a8f2f7
+Section: Tweaks
+Description: ios 7 app zoom for ios 6
+Author: craw
+Name: iOS7Zoom
+
