@@ -1,8 +1,21 @@
-Origin: cr2w
-Label: cr2w tweaks
-Suite: stable
-Version: 1.0
-Codename: ios
-Architectures: iphoneos-arm
-Components: main
-Description: kinda private repo for my ipad on ios 6
+Date: Fri, 27 Nov 2026 14:17:51 +0000
+MD5Sum:
+ 2267dee892312b670e3063ac54303c1e             1736 Packages
+ 34d7873310b4d9f6ec60b551d6d74e8b              960 Packages.bz2
+ 5de4d795639039905e973287801ca764              884 Packages.gz
+ 09fd80e6671f972c3f8fddb6d5422696               38 Release
+SHA1:
+ a61e8e498daf1c2fc6a4594f5d6c3acd0d5fde06             1736 Packages
+ 21b13071faeec7cc96e6c204666dab6a562ef926              960 Packages.bz2
+ a1935aae3f6a1d09f672945ec0275b38740e5701              884 Packages.gz
+ 7fd15020f38597c9883d839cd42ff2d49aebbbb3               38 Release
+SHA256:
+ d578ebebc6d2472d8cfb56c21f1e7c6daaa93b1cc961da70b277c4ac857b5430             1736 Packages
+ 12515c53fc75e145dfaff7be044fd14a7c1c7fed3d57b214146c67492c3729fd              960 Packages.bz2
+ eddaee99f7d57f0f86ff970c18d12d0e175054af6fdc801ba85557c39a3d17bc              884 Packages.gz
+ 51d36db81838f999fc7b2bc3887ba9bc09005e5f5bb037bf98fdb7e3712ae667               38 Release
+SHA512:
+ e5628da2e2ab50cb5c8c50e4696a09b15cc7f42c7330ab753c52c5112a1e6b32dc84c2f347f636fcdf5f3bb67e1e4bfbb74b542e4fbbe6356df94244074e86b8             1736 Packages
+ 008774b29fd8944c588546ca03b3ccf4fa05e50ffa44b1bf2de1ef09cc04f67a0deb3e14b8542e5e7ecf8030e11acf425e6dbafad676b345676146b055ee8b47              960 Packages.bz2
+ 86cb14a26fc0f2f32d73bf6349b65c46086fff3d637d5333a96617d35f6809b0871380920940825827381e724813159bfd9e93d25af5207c8796f54d11553056              884 Packages.gz
+ 8cd6757fd4c8cd77cbdb62745da3253e4c1db493a3a651dd8e7c07d18184cff9746c970ee96496bda8f4ad3bc3237f4381d094ec2c710fb526c9090100deb56c               38 Release
